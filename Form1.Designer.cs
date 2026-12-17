@@ -37,7 +37,7 @@
             // 
             // button1
             // 
-            button1.Location = new Point(107, 104);
+            button1.Location = new Point(138, 104);
             button1.Name = "button1";
             button1.Size = new Size(75, 27);
             button1.TabIndex = 0;
@@ -47,14 +47,14 @@
             // 
             // textBox1
             // 
-            textBox1.Location = new Point(82, 12);
+            textBox1.Location = new Point(113, 12);
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(100, 23);
             textBox1.TabIndex = 1;
             // 
             // textBox2
             // 
-            textBox2.Location = new Point(82, 60);
+            textBox2.Location = new Point(113, 60);
             textBox2.Name = "textBox2";
             textBox2.Size = new Size(100, 23);
             textBox2.TabIndex = 2;
@@ -62,7 +62,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(12, 15);
+            label1.Location = new Point(43, 15);
             label1.Name = "label1";
             label1.Size = new Size(42, 15);
             label1.TabIndex = 3;
@@ -71,7 +71,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(12, 63);
+            label2.Location = new Point(43, 63);
             label2.Name = "label2";
             label2.Size = new Size(42, 15);
             label2.TabIndex = 4;
@@ -81,14 +81,14 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(191, 143);
+            ClientSize = new Size(254, 143);
             Controls.Add(label2);
             Controls.Add(label1);
             Controls.Add(textBox2);
             Controls.Add(textBox1);
             Controls.Add(button1);
             Name = "Form1";
-            Text = "Form1";
+            Text = "s43050216";
             Load += Form1_Load;
             ResumeLayout(false);
             PerformLayout();
